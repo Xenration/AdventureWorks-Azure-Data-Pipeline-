@@ -47,10 +47,10 @@ End-to-end data engineering pipeline built on Microsoft Azure using the **Medall
 ![Silver Layer Transformations with Databricks](screenshots/silver_layer.png)
 ![Silver Layer](screenshots/adlsilver.png)
 ### Gold Layer
-![Gold Layer](screenshots/gold-layer.png)
-
+![Gold Layer](screenshots/gold.png)
+![Gold Layer SQL SCRIPTS](screenshots/synapse1.png)
 ### Power BI Dashboard
-![Power BI Dashboard](screenshots/powerbi-dashboard.png)
+![Power BI Dashboard](screenshots/BI_dashboard.png)
 
 ## Future Enhancements
 
