@@ -4,7 +4,7 @@ End-to-end data engineering pipeline built on Microsoft Azure using the **Medall
 
 ## Architecture
 
-![Azure Data Engineering Architecture](screenshots/architecture.png)
+![Azure Data Engineering Architecture](screenshots/arch.png)
 
 ## Pipeline Workflow
 
@@ -30,7 +30,7 @@ End-to-end data engineering pipeline built on Microsoft Azure using the **Medall
 ## Screenshots
 
 ### ADF Pipeline
-![ADF Pipeline](screenshots/adf-pipeline.png)
+![ADF Pipeline](screenshots/adf1.png)
 
 ### Pipeline Execution
 ![Pipeline Execution](screenshots/pipeline-execution.png)
