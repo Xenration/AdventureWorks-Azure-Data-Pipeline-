@@ -30,20 +30,22 @@ End-to-end data engineering pipeline built on Microsoft Azure using the **Medall
 ## Screenshots
 
 ### ADF Pipeline
-![ADF Pipeline](screenshots/adf1.png)
+![ADF Pipeline Creation](screenshots/Screenshot 2026-12-23 110652.png)
+![ADF Pipeline Creation inside](screenshots/adf2.png)
+![ADF Pipeline execution ](screenshots/adf3.png)
 
 ### Pipeline Execution
 ![Pipeline Execution](screenshots/pipeline-execution.png)
 
 ### ADLS Gen2 Storage
-![ADLS Gen2 Storage](screenshots/adls-storage.png)
+![ADLS Gen2 Storage](screenshots/adl1.png)
 
 ### Bronze Layer
-![Bronze Layer](screenshots/bronze-layer.png)
+![Bronze Layer](screenshots/adlbronze.png)
 
 ### Silver Layer
-![Silver Layer](screenshots/silver-layer.png)
-
+![Silver Layer Transformations with Databricks](screenshots/silver_layer.png)
+![Silver Layer](screenshots/adlsilver.png)
 ### Gold Layer
 ![Gold Layer](screenshots/gold-layer.png)
 
