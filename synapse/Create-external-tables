@@ -1,0 +1,41 @@
+CREATE DATABASE SCOPED CREDENTIAL cred_pratik
+WITH
+    IDENTITY = 'Managed Identity';
+
+
+CREATE EXTERNAL DATA SOURCE source_silver
+ WITH  
+ (
+    LOCATION='awstoragedatalake.blob.core.windows.net/silver'
+ )
+
+
+ CREATE EXTERNAL DATA SOURCE source_gold
+ WITH  
+ (
+    LOCATION='awstoragedatalake.blob.core.windows.net/gold'
+ )
+
+CREATE EXTERNAL FILE FORMAT format_parquet
+WITH
+(
+    FORMAT_TYPE = PARQUET,
+    DATA_COMPRESSION = 'org.apache.hadoop.io.compress.SnappyCodec'
+);
+
+
+
+
+-------------------------------
+----Create Exxternal Tables Extsales
+-------------------------------
+CREATE EXTERNAL TABLE gold.extsales
+WITH
+(
+    LOCATION = 'extsales',
+    DATA_SOURCE = source_gold,
+    FILE_FORMAT = format_parquet
+)
+AS
+SELECT * FROM gold.sales;
+GO
