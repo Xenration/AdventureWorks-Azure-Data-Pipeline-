@@ -27,7 +27,7 @@ End-to-end data engineering pipeline built on Microsoft Azure using the **Medall
 * **Storage Optimization:** Converted raw CSV files in Bronze to columnar **Parquet** format in Silver and Gold for faster querying and reduced scan overhead.
 * **Analytics-Ready Serving:** Exposed `gold.extsales` directly to Power BI Desktop to decouple reporting from raw ingestion storage.
 
-## Screenshots
+## Workflow
 
 ### ADF Pipeline
 ![ADF Pipeline Creation](screenshots/Screenshot 2026-12-23 110652.png)
